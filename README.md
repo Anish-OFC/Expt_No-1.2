@@ -19,8 +19,17 @@ To sketch the given drawing with dimensions using Autodesk Fusion 360.
 1. Open a new file and select the Sketch icon.
 2. Select the plane for sketching.
 3. Use sketch tools such as Line, Circle, Arc, Rectangle, and Polygon to draw the given sketch.
+
+   <img width="331" height="532" alt="Fusion 360 sketch tools" src="https://github.com/user-attachments/assets/1d48aa64-ed79-47cf-a708-bb2f94255227" />
+
 4. Use sketch editing tools such as Trim, Mirror, and Move to modify the sketch.
+
+   <img width="223" height="338" alt="Fusion 360 modify tools" src="https://github.com/user-attachments/assets/14660d5b-025c-467a-b8fd-8fe1e81740b3" />
+
 5. Apply Tangent constraints where circular and curved segments meet.
+
+   <img width="285" height="452" alt="Fusion 360 Tangent constraint menu" src="https://github.com/user-attachments/assets/99c0e700-c7fa-41eb-b141-4564e877fb39" />
+
 6. Draw horizontal and vertical construction lines to mark the diagram centre.
 7. Draw the central circles and apply their dimensions.
 8. Draw the four outer circles at the top, bottom, left, and right positions.
